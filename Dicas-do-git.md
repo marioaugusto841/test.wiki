@@ -32,3 +32,10 @@ Ex: git add app/models/mercadolivre_helper.rb
 ### Envia o codigo para a branch remota, antes de fazer isso estava local
 > git push
 Se der o erro fatal: "The current branch feature/" você roda o comando sugerido. Ex git push --set-upstream origin feature/C2S-XXX
+
+
+### Como puxar atualizações da branch master
+> git checkout master
+> git pull
+> git checkout feature/C2S-XXX
+> git merge master
