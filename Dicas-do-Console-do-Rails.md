@@ -6,3 +6,5 @@
 
 ### a.customer : Pegar o usuario que mandou o lead
 
+### rails c --sandbox : usa para abrir o console sem modificar nada no banco
+
