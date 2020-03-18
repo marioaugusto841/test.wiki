@@ -7,3 +7,6 @@
 * CheckWebmotorsLeads.new.perform
 
 ### 3º Passo: Achar o lead que está procurando com alguns codigos que estão no wiki de  dicas do console
+
+
+OBS: wb_leads.select{ |item| item.anuncio.blindado.present? }
