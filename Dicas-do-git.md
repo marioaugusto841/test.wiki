@@ -35,7 +35,7 @@ Se der o erro fatal: "The current branch feature/" você roda o comando sugerido
 
 
 ### Como puxar atualizações da branch master
-> git checkout master
-> git pull
-> git checkout feature/C2S-XXX
-> git merge master
+* git checkout master
+* git pull
+* git checkout feature/C2S-XXX
+* git merge master
