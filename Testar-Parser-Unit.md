@@ -13,4 +13,4 @@
 ### 5° Passo:
 - Testar se está tudo correto no parser, dar o comando: "bundle exec rspec spec/lib/parsers/[Nome_path]"
 
-**OBS: Linha muito grande, usar o "api/spec/lib/parsers/parser_zs_imoveis_spec.rb"**
+**OBS: Linha muito grande, usar o "# rubocop:disable Metrics/LineLength"**
